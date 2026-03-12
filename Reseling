@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elite Vendor Hub</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f8f8; color: #333; }
+header { background: black; color: white; padding: 1em; text-align: center; font-size: 1.5em; }
+.hero { text-align: center; padding: 3em 1em; background: linear-gradient(to right, #111, #333); color: white; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5em; padding: 2em; max-width: 1000px; margin: auto; }
+.product { background: white; padding: 1em; border-radius: 8px; box-shadow: 0 0 8px rgba(0,0,0,0.1); text-align: center; }
+.product h3 { margin: 0.5em 0; }
+button { background: black; color: white; border: none; padding: 0.8em 1.2em; border-radius: 6px; cursor: pointer; font-weight: bold; }
+button:hover { background: #333; }
+footer { text-align: center; padding: 2em; background: #111; color: white; }
+</style>
+</head>
+<body>
+<header>Elite Vendor Hub</header>
+<section class="hero">
+<h1>Unlock Access to Elite Vendors</h1>
+<p>Get exclusive vendor lists for $8 each or grab the Elite Bundle for less.</p>
+</section>
+
+<section class="products">
+<div class="product">
+<h3>Clothing Vendor</h3>
+<p>$8</p>
+<button onclick="buy('price_clothing')">Buy Now</button>
+</div>
+<div class="product">
+<h3>AirPod Vendor</h3>
+<p>$8</p>
+<button onclick="buy('price_airpod')">Buy Now</button>
+</div>
+<div class="product">
+<h3>AirPod Max Vendor</h3>
+<p>$8</p>
+<button onclick="buy('price_airpodmax')">Buy Now</button>
+</div>
+<div class="product">
+<h3>Golf Club Vendor</h3>
+<p>$8</p>
+<button onclick="buy('price_golf')">Buy Now</button>
+</div>
+<div class="product">
+<h3>Cologne Vendor</h3>
+<p>$8</p>
+<button onclick="buy('price_cologne')">Buy Now</button>
+</div>
+<div class="product">
+<h3>Designer Bag Vendor</h3>
+<p>$8</p>
+<button onclick="buy('price_bag')">Buy Now</button>
+</div>
+<div class="product">
+<h3>Elite Bundle</h3>
+<p>$48</p>
+<button onclick="buy('price_bundle')">Buy Elite Bundle</button>
+</div>
+</section>
